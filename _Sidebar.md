@@ -1,9 +1,9 @@
-<h1>🧾기획서</h1>
+<h1>🧾 기획서</h1>
 
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/Ground-Rule">Ground Rule</a>
 
 
-<h1>🗓스크럼 기록</h1>
+<h1>🗓 스크럼 기록</h1>
 
 
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D-1%EC%A3%BC%EC%B0%A8">1주차</a>
@@ -13,6 +13,6 @@
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D-5%EC%A3%BC%EC%B0%A8">5주차</a>
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D-6%EC%A3%BC%EC%B0%A8">6주차</a>
 
-<h1>🛠기술스택</h1>
+<h1>🛠 기술스택</h1>
 
 * <a href="https://www.notion.so/heroleggo/Tech-Stack-8a44e900b66544e0ae080d429892b6d2">노션</a>
