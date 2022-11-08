@@ -3,7 +3,7 @@
 
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D-1%EC%A3%BC%EC%B0%A8">1주차</a>
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D-2%EC%A3%BC%EC%B0%A8">2주차</a>
-* <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D">3주차</a>
-* <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D">4주차</a>
-* <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D">5주차</a>
-* <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D">6주차</a>
+* <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D-3%EC%A3%BC%EC%B0%A8">3주차</a>
+* <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D-4%EC%A3%BC%EC%B0%A8">4주차</a>
+* <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D-5%EC%A3%BC%EC%B0%A8">5주차</a>
+* <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D-6%EC%A3%BC%EC%B0%A8">6주차</a>
