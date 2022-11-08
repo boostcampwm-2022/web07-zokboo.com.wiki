@@ -1,4 +1,5 @@
-<h1><a href="">❗️Ground Rule❗️</a></h1>
+<h1>기획서</h1>
+<a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/Ground-Rule">Ground Rule</a>
 
 
 <h1>스크럼 기록</h1>
