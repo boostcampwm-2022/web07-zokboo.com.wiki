@@ -15,4 +15,4 @@
 
 <h1>🛠기술스택</h1>
 
-* <a href="https://www.notion.so/heroleggo/Tech-Stack-8a44e900b66544e0ae080d429892b6d2">노션링크</a>
+* <a href="https://www.notion.so/heroleggo/Tech-Stack-8a44e900b66544e0ae080d429892b6d2">노션</a>
