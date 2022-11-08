@@ -2,14 +2,14 @@
 
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/Ground-Rule">Ground Rule</a>
 
-<h1>회고</h1>
+<h1>🌥 회고</h1>
 
-<h3>팀 회고</h3>
+<h3>🤼‍♀️ 팀 회고</h3>
 
 * ~~
 * ~~
 
-<h3>개인 회고</h3>
+<h3>🙆‍♂️ 개인 회고</h3>
 
 * ~~
 
