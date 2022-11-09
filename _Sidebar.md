@@ -25,3 +25,6 @@
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D-5%EC%A3%BC%EC%B0%A8">5주차</a>
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D-6%EC%A3%BC%EC%B0%A8">6주차</a>
 
+<h1>📑 회의록</h1>
+
+* <a href="https://www.notion.so/heroleggo/27e246fdb6b84f5a880cab45e6a9719d">1주차 회의록</a>
