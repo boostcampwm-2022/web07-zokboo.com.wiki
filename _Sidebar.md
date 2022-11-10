@@ -1,7 +1,7 @@
 <h1>🧾 기획서</h1>
 
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/Ground-Rule">Ground Rule</a>
-* <a href="https://www.notion.so/heroleggo/Tech-Stack-8a44e900b66544e0ae080d429892b6d2">기술스택</a>
+* <a href="https://worldcon.notion.site/e9bf6473f0bc4b8eb3efed0ad2401bae">기술스택</a>
 * <a href="https://miro.com/app/board/uXjVPGG9Ne4=/">아이디어 회의</a>
 * <a href="https://www.erdcloud.com/team/zhFWcdZqK5yjTNe7W">ERD</a>
 <h1>🌥 회고</h1>
