@@ -4,6 +4,7 @@
 * <a href="https://worldcon.notion.site/e9bf6473f0bc4b8eb3efed0ad2401bae">기술스택</a>
 * <a href="https://miro.com/app/board/uXjVPGG9Ne4=/">아이디어 회의</a>
 * <a href="https://www.erdcloud.com/team/zhFWcdZqK5yjTNe7W">ERD</a>
+* <a href="https://worldcon.notion.site/zokboo-com-b937990975504f3797e97455b4192ed8">기획서</a>
 <h1>🌥 회고</h1>
 
 <h3>🤼‍♀️ 팀 회고</h3>
