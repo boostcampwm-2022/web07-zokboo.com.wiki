@@ -13,6 +13,8 @@
 
 <h3>🙆‍♂️ 개인 회고</h3>
 
+* <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/J077-%EB%B0%95%EC%83%81%ED%98%81-1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">J077 박상혁 1주차 개인 회고</a>
+
 * ~~
 
 <h1>🗓 스크럼 기록</h1>
