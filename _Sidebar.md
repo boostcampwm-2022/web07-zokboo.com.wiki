@@ -5,7 +5,7 @@
 * <a href="https://miro.com/app/board/uXjVPGG9Ne4=/">아이디어 회의</a>
 * <a href="https://www.erdcloud.com/team/zhFWcdZqK5yjTNe7W">ERD</a>
 * <a href="https://worldcon.notion.site/zokboo-com-b937990975504f3797e97455b4192ed8">기획서</a>
-* <a href="https://worldcon.notion.site/cf05c4b5adeb46a28a9d71f7a560a339?v=e04325d611304eff91f2f2d5fd9a3682">회의록</a>
+
 
 <h1>🌥 회고</h1>
 
@@ -30,3 +30,4 @@
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D-5%EC%A3%BC%EC%B0%A8">5주차</a>
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D-6%EC%A3%BC%EC%B0%A8">6주차</a>
 
+<h1><a href="https://worldcon.notion.site/cf05c4b5adeb46a28a9d71f7a560a339?v=e04325d611304eff91f2f2d5fd9a3682">📰회의록</a></h1>
