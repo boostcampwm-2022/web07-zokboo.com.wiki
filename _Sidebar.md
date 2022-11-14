@@ -30,4 +30,4 @@
 
 <h1>📑 회의록</h1>
 
-* <a href="https://www.notion.so/heroleggo/27e246fdb6b84f5a880cab45e6a9719d">1주차 회의록</a>
+* <a href="https://worldcon.notion.site/cf05c4b5adeb46a28a9d71f7a560a339?v=e04325d611304eff91f2f2d5fd9a3682">1주차 회의록</a>
