@@ -6,7 +6,7 @@
 * <a href="https://www.erdcloud.com/team/zhFWcdZqK5yjTNe7W">ERD</a>
 * <a href="https://worldcon.notion.site/zokboo-com-b937990975504f3797e97455b4192ed8">기획서</a>
 
-<h1>📝 주간 스프린트 계획서</h1>
+<h1>📝 스프린트 계획서</h1>
 
 <h1>🌥 회고</h1>
 
