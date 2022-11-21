@@ -9,6 +9,7 @@
 <h1>📝 스프린트 계획서</h1>
 
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D%EC%84%9C">2주차 스프린트 계획서</a>
+* <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D%EC%84%9C">3주차 스프린트 계획서</a>
 
 <h1>🌥 회고</h1>
 
