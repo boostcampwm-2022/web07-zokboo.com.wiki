@@ -19,6 +19,7 @@
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">1주차 팀 회고</a>
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/2%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">2주차 팀 회고</a>
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/3%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">3주차 팀 회고</a>
+* <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/4%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">4주차 팀 회고</a>
 
 <h3>🙆‍♂️ 개인 회고</h3>
 
