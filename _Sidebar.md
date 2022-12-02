@@ -52,6 +52,8 @@
 
 <details>
 <summary>4주차</summary>
+
+* <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/J124-%EC%9C%A0%EC%98%81%EC%9B%85-4%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">J124 유영웅 4주차 개인 회고</a>
 </details>
 
 <details>
