@@ -47,7 +47,7 @@
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/J021-%EA%B9%80%EA%B1%B4%EC%9A%B0-3%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0">J021 김건우 3주차 개인 회고</a>
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/J124-%EC%9C%A0%EC%98%81%EC%9B%85-3%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">J124 유영웅 3주차 개인 회고</a>
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/J077-%EB%B0%95%EC%83%81%ED%98%81-3%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">J077 박상혁 3주차 개인 회고</a>
-* <a href="https://github.com/boostcampwm-2022/web07-zokboo099.com/wiki/J099-%EC%84%9C%EC%9E%AC%EC%99%84-3%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">J099 서재완 3주차 개인 회고</a>
+* <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/J099-%EC%84%9C%EC%9E%AC%EC%99%84-3%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">J099 서재완 3주차 개인 회고</a>
 
 </details>
 
