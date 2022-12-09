@@ -68,6 +68,7 @@
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/J021-%EA%B9%80%EA%B1%B4%EC%9A%B0-5%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0">J021 김건우 5주차 개인회고</a>
 * <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/J124-%EB%B0%95%EC%83%81%ED%98%81-5%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">J077 박상혁 5주차 개인회고</a>
 </details>
+* <a href="https://github.com/boostcampwm-2022/web07-zokboo.com/wiki/J124-%EC%9C%A0%EC%98%81%EC%9B%85-5%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">J124 유영웅 5주차 개인 회고</a>
 
 <details>
 <summary>6주차</summary>
